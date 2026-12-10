@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Fuzzy+Bubbles:wght@400;700&display=swap');
+
+body{
+    margin: 0;
+    font-family: 'Boldonse';
+}
+nav{
+    background-color: rgba(140, 230, 120, 0.8);
+}
+nav > ul{
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding-block: 5px;
+    justify-content: space-around;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: black;
+}
